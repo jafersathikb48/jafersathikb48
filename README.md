@@ -4,8 +4,8 @@
 
 **I understand the problem, build the system, and ship it.**
 
-Software engineer working across backend systems, applied ML and test automation.<br>
-B.Tech Information Technology at PSG College of Technology · Open to internships and freelance work now, full-time from 2027.
+I work on backend systems, applied ML and test automation.<br>
+B.Tech Information Technology at PSG College of Technology · open to internships and freelance work now, full-time from 2027.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-jafersathikb48.github.io-0A66C2?style=for-the-badge)](https://jafersathikb48.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jafersathikb48-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jafersathikb48)
@@ -19,8 +19,8 @@ B.Tech Information Technology at PSG College of Technology · Open to internship
 
 ### Experience
 
-- **Software Engineering Intern, IT Core Solutions** (Dec 2025 – Mar 2026): built an order and inventory system with bill-of-materials stock deduction in Laravel ([Forge Inventory](https://github.com/jafersathikb48/forge-inventory)).
-- **Freelance full-stack developer, Yutira 2026** (national symposium, PSG Tech): built the registration and event platform that handled 242 registrations and 28 paper submissions ([Yutira Event Platform](https://github.com/jafersathikb48/yutira-event-platform)).
+- **Software Engineering Intern, IT Core Solutions** (Dec 2025 – Mar 2026): built a Laravel order and inventory system that deducts stock through each product's bill of materials ([Forge Inventory](https://github.com/jafersathikb48/forge-inventory)).
+- **Freelance full-stack developer, Yutira 2026** (national symposium, PSG Tech): built the registration and event site, which handled 242 registrations and 28 paper submissions ([Yutira Event Platform](https://github.com/jafersathikb48/yutira-event-platform)).
 
 ### Featured projects
 
@@ -29,16 +29,17 @@ B.Tech Information Technology at PSG College of Technology · Open to internship
 | [Durable Agent Workflow Engine](https://github.com/jafersathikb48/durable-agent-workflow-engine) | Resumable, crash-safe workflows for long-running AI agents, with human approval steps and an audit trail | 61 tests on PostgreSQL in CI, 0 known vulnerabilities | TypeScript, PostgreSQL, OpenTelemetry |
 | [Demand Forecasting Copilot](https://github.com/jafersathikb48/agentic-demand-forecasting-copilot) | Forecasts real Walmart (M5) sales, turns them into inventory decisions, and answers questions through a tool-calling agent | WAPE 0.447 vs 0.492 seasonal naive; 90% intervals covered 91.8% | Python, LightGBM, FastAPI, Streamlit |
 | [Autonomous QA Platform](https://github.com/jafersathikb48/autonomous-qa-platform) | UI, API and contract test automation with self-healing locators, flaky-test detection and validated test generation | Same suite in 8.56 s on Playwright vs 17.17 s on Selenium | Python, Playwright, Selenium, pytest |
-| [AegisRAG](https://github.com/jafersathikb48/aegis-rag) | Private, local document Q&A that redacts personal data before indexing | 63 tests, CI on Python 3.10–3.13 | Python, FastAPI, sentence-transformers |
-| [Sentinel AI Gateway](https://github.com/jafersathikb48/sentinel-ai-gateway) | Checks AI-agent actions against MITRE ATT&CK-mapped signatures before they run | 14 signatures, bypass-tested | Python, FastAPI, Pydantic |
+| [AegisRAG](https://github.com/jafersathikb48/aegis-rag) | Document Q&A that runs locally and redacts personal data before indexing | 63 tests, CI on Python 3.10–3.13 | Python, FastAPI, sentence-transformers |
+| [Sentinel AI Gateway](https://github.com/jafersathikb48/sentinel-ai-gateway) | Checks AI-agent actions against threat signatures mapped to MITRE ATLAS before they run | 14 signatures, bypass-tested | Python, FastAPI, Pydantic |
 | [Smart Medical Equipment Management](https://github.com/jafersathikb48/smart-medical-equipment-management) | Hospital equipment maintenance on Power Platform with approvals, KPIs and Power BI reporting | 210 tests on the business rules and flows | Dataverse, Power Automate, Power BI, Python |
 
-More: [Hybrid Prediction-Reachability](https://github.com/jafersathikb48/hybrid-prediction-reachability) (motion planning for autonomous vehicles) · [CreatorReach](https://github.com/jafersathikb48/CreatorReach) (creator discovery and outreach)
+Also: [Hybrid Prediction-Reachability](https://github.com/jafersathikb48/hybrid-prediction-reachability) (motion planning for autonomous vehicles) · [CreatorReach](https://github.com/jafersathikb48/CreatorReach) (creator discovery and outreach)
 
 ### Open source
 
-- **Merged:** [mdn/content #46869](https://github.com/mdn/content/pull/46869) (MDN Web Docs) · [chrisbottin/xml-parser #79](https://github.com/chrisbottin/xml-parser/pull/79) (removed a quadratic slowdown in the XML parser)
-- **In review:** [grafana/grafana #141065](https://github.com/grafana/grafana/pull/141065) · [usebruno/bruno #10097](https://github.com/usebruno/bruno/pull/10097) (large HTML responses now format in about 1 s instead of 65 s)
+Merged: [mdn/content #46869](https://github.com/mdn/content/pull/46869) (MDN Web Docs) and [chrisbottin/xml-parser #79](https://github.com/chrisbottin/xml-parser/pull/79), which removed a quadratic slowdown in the parser.
+
+In review: [grafana/grafana #141065](https://github.com/grafana/grafana/pull/141065) and [usebruno/bruno #10097](https://github.com/usebruno/bruno/pull/10097), which gets large HTML responses formatting in about 1 s instead of 65 s.
 
 ### Tech stack
 
