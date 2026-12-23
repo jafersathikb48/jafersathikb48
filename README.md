@@ -38,7 +38,7 @@ Based in Coimbatore · preferred: Bengaluru, Hyderabad, Pune, Chennai, Coimbator
   <img src="https://skillicons.dev/icons?i=py,ts,js,php,fastapi,react,nextjs,laravel,postgres,mongodb,mysql,pytorch,sklearn,selenium,docker,githubactions&perline=8" alt="Python, TypeScript, JavaScript, PHP, FastAPI, React, Next.js, Laravel, PostgreSQL, MongoDB, MySQL, PyTorch, scikit-learn, Selenium, Docker, GitHub Actions">
 </p>
 
-Also Playwright, LightGBM, OpenTelemetry and Power Platform (Dataverse, Power Automate, Power BI).
+Also Playwright, LightGBM, OpenTelemetry, n8n and Power Platform (Dataverse, Power Automate, Power BI).
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=jafersathikb48&show_icons=true&hide=stars,issues&show=prs_merged&hide_rank=true&hide_border=true&theme=transparent&title_color=2563EB&icon_color=7C3AED&custom_title=GitHub%20activity" alt="GitHub activity: commits, pull requests and merged pull requests">
