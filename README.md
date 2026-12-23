@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<a href="https://jafersathikb48.github.io/portfolio/"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=2600&pause=900&color=2563EB&center=true&vCenter=true&width=520&lines=Understand+the+problem.;Build+the+system.;Ship+it." alt="Understand the problem. Build the system. Ship it."></a>
+<a href="https://jafersathikb48.github.io/portfolio/"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=2200&pause=800&color=2563EB&center=true&vCenter=true&width=520&lines=Understand+the+problem.;Design+the+system.;Build+it+in+small+steps.;Test+it+properly.;Deploy+it." alt="Understand the problem. Design the system. Build it in small steps. Test it properly. Deploy it."></a>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jafersathikb48.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jafersathikb48)
