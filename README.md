@@ -17,7 +17,7 @@ Open to internships and freelance work now, full-time from 2027 · open to reloc
 
 <p>
   <img src="https://img.shields.io/badge/public_projects-10-2563EB?style=flat-square" alt="10 public projects">
-  <img src="https://img.shields.io/badge/open--source_PRs-4-7C3AED?style=flat-square" alt="4 open-source PRs">
+  <img src="https://img.shields.io/badge/open--source_PRs-2_merged_·_2_in_review-7C3AED?style=flat-square" alt="Open-source PRs: 2 merged, 2 in review">
   <img src="https://img.shields.io/badge/registrations_handled-242-EC4899?style=flat-square" alt="242 registrations handled">
 </p>
 
