@@ -7,26 +7,20 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jafersathikb48.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jafersathikb48)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jafersathikb48@gmail.com)
-![Profile views](https://komarev.com/ghpvc/?username=jafersathikb48&label=views&color=7C3AED&style=for-the-badge)
 
 </div>
 
 I'm an IT undergrad at **PSG College of Technology** who likes taking a messy problem and turning it into something that actually works. I work across the stack: backend, frontend, data and ML, testing and deployment, and pick up whatever the problem needs.
 
-Open to internships and freelance work now, full-time from 2027 · open to relocation and remote.
-
-<p>
-  <img src="https://img.shields.io/badge/public_projects-10-2563EB?style=flat-square" alt="10 public projects">
-  <img src="https://img.shields.io/badge/open--source_PRs-2_merged_·_2_in_review-7C3AED?style=flat-square" alt="Open-source PRs: 2 merged, 2 in review">
-  <img src="https://img.shields.io/badge/registrations_handled-242-EC4899?style=flat-square" alt="242 registrations handled">
-</p>
+Open to internships and freelance work now, full-time from 2027.<br>
+Based in Coimbatore · preferred: Bengaluru, Hyderabad, Pune, Chennai, Coimbatore · open to any location, on-site, hybrid or remote.
 
 ### Where I've worked
 
 | | |
 |---|---|
-| **IT Core Solutions** · Software engineering intern<br><sub>Dec 2025 – Mar 2026</sub> | Built an order and inventory system for a client. Stock is deducted through each product's bill of materials inside locked transactions, so two orders can never oversell the same part. |
-| **Yutira 2026, PSG Tech** · Freelance full-stack developer<br><sub>2026</sub> | Built the national symposium's registration platform end to end: sign-up with email verification, paper submissions and an admin dashboard. It handled **242 registrations** and **28 papers**. |
+| **IT Core Solutions** · Software engineering intern<br><sub>Dec 2025 – Mar 2026</sub> | Built an order and inventory system for a client. Stock is deducted through each product's bill of materials inside row-locked transactions to prevent overselling. |
+| **Yutira 2026, PSG Tech** · Freelance full-stack developer<br><sub>Mar 2026</sub> | Built the national symposium's registration platform end to end: sign-up with email verification, paper submissions and an admin dashboard. It handled **242 registrations** and **28 papers**. |
 
 ### Open source
 
