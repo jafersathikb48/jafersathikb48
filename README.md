@@ -7,6 +7,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jafersathikb48.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jafersathikb48)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jafersathikb48@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=jafersathikb48&label=profile%20views&color=7C3AED&style=for-the-badge)
 
 </div>
 
@@ -40,7 +41,8 @@ Based in Coimbatore · preferred: Bengaluru, Hyderabad, Pune, Chennai, Coimbator
 Also Playwright, LightGBM, OpenTelemetry and Power Platform (Dataverse, Power Automate, Power BI).
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jafersathikb48&layout=compact&hide_border=true&langs_count=6&theme=transparent&title_color=2563EB" alt="Top languages">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jafersathikb48&show_icons=true&hide=stars,issues&show=prs_merged&hide_rank=true&hide_border=true&theme=transparent&title_color=2563EB&icon_color=7C3AED&custom_title=GitHub%20activity" alt="GitHub activity: commits, pull requests and merged pull requests">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jafersathikb48&layout=compact&hide_border=true&langs_count=6&theme=transparent&title_color=2563EB" alt="Top languages">
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:7C3AED,100:2563EB&height=110&section=footer" alt="">
