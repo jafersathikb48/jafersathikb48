@@ -28,7 +28,6 @@ Based in Coimbatore · preferred: Bengaluru, Hyderabad, Pune, Chennai, Coimbator
 | | Project | Contribution | Status |
 |:-:|---|---|---|
 | <img src="https://github.com/chrisbottin.png?size=40" width="20" alt=""> | [xml-parser #79](https://github.com/chrisbottin/xml-parser/pull/79) | Fixed a quadratic slowdown: a 7 MB document now parses in about 1 s instead of 65 s | ![merged](https://img.shields.io/badge/merged-8250DF?style=flat-square) |
-| <img src="https://github.com/mdn.png?size=40" width="20" alt=""> | [MDN Web Docs #46869](https://github.com/mdn/content/pull/46869) | Fixed a misleading comment in the Vibration API example | ![merged](https://img.shields.io/badge/merged-8250DF?style=flat-square) |
 | <img src="https://github.com/grafana.png?size=40" width="20" alt=""> | [Grafana #141065](https://github.com/grafana/grafana/pull/141065) | Kept table rows aligned in the Time series to table transformation | ![merged](https://img.shields.io/badge/merged-8250DF?style=flat-square) |
 | <img src="https://github.com/usebruno.png?size=40" width="20" alt=""> | [Bruno #10097](https://github.com/usebruno/bruno/pull/10097) | Large HTML responses now render in full without freezing | ![in review](https://img.shields.io/badge/in_review-2563EB?style=flat-square) |
 
