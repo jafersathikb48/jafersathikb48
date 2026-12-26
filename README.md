@@ -41,8 +41,8 @@ Based in Coimbatore · preferred: Bengaluru, Hyderabad, Pune, Chennai, Coimbator
 Also Playwright, LightGBM, OpenTelemetry, n8n and Power Platform (Dataverse, Power Automate, Power BI).
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jafersathikb48&show_icons=true&hide=stars,issues&show=prs_merged&hide_rank=true&hide_border=true&theme=transparent&title_color=2563EB&icon_color=7C3AED&custom_title=GitHub%20activity" alt="GitHub activity: commits, pull requests and merged pull requests">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jafersathikb48&layout=compact&hide_border=true&langs_count=6&theme=transparent&title_color=2563EB" alt="Top languages">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=jafersathikb48&show_icons=true&hide=stars,issues&show=prs_merged&hide_rank=true&hide_border=true&theme=transparent&title_color=2563EB&icon_color=7C3AED&custom_title=GitHub%20activity" alt="GitHub activity: commits, pull requests and merged pull requests">
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=jafersathikb48&layout=compact&hide_border=true&langs_count=6&theme=transparent&title_color=2563EB" alt="Top languages">
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:7C3AED,100:2563EB&height=110&section=footer" alt="">
